@@ -1,3 +1,9 @@
-An analog of a bot with vk.com/sglypa
-The essence of the bot is that it remembers user messages in the chat (so far only text, images and videos can be added later). The bot then randomly selects phrases from the accumulated chat data and sends random messages. There is also functionality with commands like: склип, лп, тут вопрос
-In the future, the bot can be customized for specific tasks or improved functionality.
+# Sklip · Telegram group chat quotes
+
+Sklip saves text messages from a group chat and occasionally replies with a randomly selected phrase from its history. The idea comes from [sglypa](https://vk.com/sglypa).
+
+## Try it in a test chat
+
+Let participants know that their messages will be saved and may appear again. Add a few sample phrases, then send `склип` to see how the bot responds. Some built-in responses contain strong language.
+
+The quote pool contains text only. See [message handling](app.py) and [menu buttons](keyboards.py).
