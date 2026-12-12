@@ -2,7 +2,7 @@
 
 # A quote bot for Telegram groups
 
-Sklip picks lines from a group’s own conversation and occasionally quotes them back. It stores text messages and leaves media out of the quote pool. Inspired by [sglypa](https://vk.com/sglypa).
+Sklip picks lines from a group’s own conversation and occasionally quotes them back. It stores text messages and leaves media out of the quote pool. Inspired by [<kbd>sglypa</kbd>](https://vk.com/sglypa).
 
 > [!IMPORTANT]
 > Ask participants before saving their messages. A phrase written today may appear again later. Some built-in responses contain strong language.
@@ -13,4 +13,4 @@ Sklip picks lines from a group’s own conversation and occasionally quotes them
 2. Send `склип` in the group.
 3. A direct call can return a built-in phrase. The bot also picks messages from the chat history, so a particular quote is not guaranteed.
 
-[Message handling](app.py) · [Menu buttons](keyboards.py)
+[<kbd>Message handling</kbd>](app.py) · [<kbd>Menu buttons</kbd>](keyboards.py)
