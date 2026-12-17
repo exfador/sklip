@@ -1,5 +1,3 @@
-![Sklip](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-sklip.png)
-
 # A quote bot for Telegram groups
 
 Sklip picks lines from a group’s own conversation and occasionally quotes them back. It stores text messages and leaves media out of the quote pool. Inspired by [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-sglypa-1ce0.svg" alt="sglypa" align="absmiddle">](https://vk.com/sglypa).
